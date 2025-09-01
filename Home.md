@@ -1,6 +1,6 @@
 Release v1.2
 
-- [x] userchrome toggle extended dependency removed, added native support for hiding the whole ui when sidebar inactive
+- [x] userchrome toggle extended dependency removed, added native support for toggling UI on sidebar hidden
 - [x] added security alerts, especially useful when the UI is hidden
 - [x] alignment touch up on some elements
 - [x] explore padlock transitions and hiding, currently the author prefers leaving it alone for now
