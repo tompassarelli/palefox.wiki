@@ -1,5 +1,6 @@
 Roadmap 
 - [ ] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency -> less bugs, easier to maintain
+- [ ] support surfacing permission access notification requests while the UI is hidden
 
 Release v1.3
 
