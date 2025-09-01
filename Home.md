@@ -4,7 +4,7 @@ Release v1.2
 - [x] added security alerts, especially useful when the UI is hidden
 - [x] alignment touch up on some elements
 - [x] explore padlock transitions and hiding, currently the author prefers leaving it alone for now
-- [x] bug: identity-icon-text in some contexts is now hidden (when in chrome/extension settings) to prevent blocking url bar
+- [x] bug: identity-icon-text in some contexts is now hidden, i.e chrome/extension settings, to prevent blocking url bar
 
 Release v1.1
 
