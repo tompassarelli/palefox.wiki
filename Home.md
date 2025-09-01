@@ -1,3 +1,6 @@
+Roadmap 
+- [ ] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency -> less bugs, easier to maintain
+
 Release v1.3
 
 - [x] bug: readded userchrome dependency for stability, native support currently has race conditions with firefoxs UI that seem solveable with some CSS tricks possibly, or re-working the toggle strategy on subelements of navigator toolbox, rather than the entire toolbox.
