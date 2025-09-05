@@ -3,8 +3,8 @@ Roadmap
 - [ ] support surfacing permission access notification requests while the UI is hidden
 
 Probably not
-- [ ] ~support basing "vertical tabs" enabled option, versus horizontals tabs enabled~
- - this seems a bit finicky and frankly horizontal mode might be easier to support, but all the sidebar stuff can be hotkeyed anyway
+- ~support basing "vertical tabs" enabled option, versus horizontals tabs enabled~
+ -- this seems a bit finicky and frankly horizontal mode might be easier to support, but all the sidebar stuff can be hotkeyed anyway
 
 Release v1.31
 
