@@ -4,7 +4,7 @@ Roadmap
 
 Probably not
 - ~support basing "vertical tabs" enabled option, versus horizontals tabs enabled~
- - this seems a bit finicky and frankly horizontal mode might be easier to support, but all the sidebar stuff can be hotkeyed anyway
+ - horizontal mode from my efforts is easier to support, I don't yet see a gain of function in supporting "vertical tab" mode
 
 Release v1.31
 
