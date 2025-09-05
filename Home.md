@@ -4,7 +4,7 @@ Roadmap
 
 Probably not
 * ~support basing "vertical tabs" enabled option, versus horizontals tabs enabled~ 
-** horizontal mode from my efforts is easier to support, I don't yet see a gain of function in supporting "vertical tab" mode
+ * horizontal mode from my efforts is easier to support, I don't yet see a gain of function in supporting "vertical tab" mode
 
 Release v1.31
 
