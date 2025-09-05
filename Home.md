@@ -1,4 +1,4 @@
-Additional information not on the github readme. Roadmap is listed first, scroll down for releases (not currently tagged). 
+Additional information not on the github readme. Roadmap is listed first, then releases (not currently tagged). 
 
 Roadmap 
 - [ ] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency
