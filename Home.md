@@ -1,5 +1,6 @@
 Roadmap 
-- [ ] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency -> less bugs, easier to maintain
+- [ ] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency
+  * would eliminate the sync issues currently at times caused by accidently toggling the sidebar rather than the ext.
 - [ ] support surfacing permission access notification requests while the UI is hidden
 
 Probably Not
