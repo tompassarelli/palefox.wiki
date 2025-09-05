@@ -1,5 +1,7 @@
 Roadmap 
 - [ ] rework the userChrome.css to be based off the "vertical tabs" enabled option, versus horizontals tabs enabled
+-- this seems a bit finicky and frankly horizontal mode might be easier to support, but all the sidebar stuff can be hotkeyed anyway
+
 - [ ] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency -> less bugs, easier to maintain
 - [ ] support surfacing permission access notification requests while the UI is hidden
 
