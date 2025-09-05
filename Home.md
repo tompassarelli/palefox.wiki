@@ -1,7 +1,8 @@
 Roadmap 
 - [ ] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency
   * eliminate the sync issues currently at times caused by accidently toggling the sidebar rather than the ext.
-  * easier to install/configure Fennec UI
+  * easier to install
+  * easier to maintain
 - [ ] support surfacing permission access notification requests while the UI is hidden
 
 Probably Not
