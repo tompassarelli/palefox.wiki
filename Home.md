@@ -4,7 +4,7 @@ Roadmap
   * easier to install
   * easier to maintain
 - [ ] support surfacing permission access notification requests while the UI is hidden
-- [ ] utilize a ::before or ::after background html element for the url background, mask overflow, pop-out UI like Zen
+- [ ] utilize a ::before or ::after background html element for a relative scaling url bar (rather than the :has hack being used), mask overflow, pop-out UI like Zen
 
 Probably Not
 * ~support basing "vertical tabs" enabled option, versus horizontals tabs enabled~ there's a branch, takeaway: Firefox' horizontal tab mode (even though fennec is a vertical tab UI) from my efforts is easier to base from as a transform target, I don't yet see a gain of function in supporting "vertical tab" mode
