@@ -6,7 +6,7 @@ Roadmap
   * easier to install
   * easier to maintain
 - [ ] support surfacing permission access notification requests while the UI is hidden
-- [ ] utilize a ::before or ::after background html element for a fully dynamic relative scaling url bar (rather than a cascadin set of :has conditions every 10 pixels), mask overflow, pop-out UI like Zen
+- [ ] utilize a ::before or ::after background html element for a fully dynamic relative scaling url bar (rather than a cascading set of :has conditions every 10 pixels), mask overflow, pop-out UI like Zen
   * improve look and feel
   * improve css performance
 
