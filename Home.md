@@ -4,7 +4,7 @@ Roadmap
 
 Probably not
 * ~support basing "vertical tabs" enabled option, versus horizontals tabs enabled~ 
-  * horizontal mode from my efforts is easier to support, I don't yet see a gain of function in supporting "vertical tab" mode
+  * Firefox' horizontal tab mode (even though fennec is a vertical tab UI) from my efforts is easier to base from as a transform target, I don't yet see a gain of function in supporting "vertical tab" mode
 
 
 Release v1.31
