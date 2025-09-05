@@ -6,8 +6,9 @@ Probably Not
 * ~support basing "vertical tabs" enabled option, versus horizontals tabs enabled~ 
   * Firefox' horizontal tab mode (even though fennec is a vertical tab UI) from my efforts is easier to base from as a transform target, I don't yet see a gain of function in supporting "vertical tab" mode
 
-Things that would be nice, that I don't have a need for
+Things that probably some would find nice, that I don't have a need for
 * moving the sidebar to the right side
+* supporting "enable sidebar" when activated in firefox
 
 
 Release v1.31
