@@ -6,7 +6,7 @@ Roadmap
   * easier to install
   * easier to maintain
 - [ ] support surfacing permission access notification requests while the UI is hidden
-- [ ] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background (rather than a cascading set of :has conditions every 10 pixels), pop-out UI like Zen
+- [ ] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background (rather than a cascading set of :has conditions every 10 pixels), pop-out window overflows beyond sidebar like Zen
   * improve look and feel (perfect alignment between sideberry tabs and url bar)
   * improve css performance
 
