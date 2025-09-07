@@ -1,5 +1,3 @@
-## Known Issues & Troubleshooting
-
 ### Notifications Hidden When UI Toggled
 **Issue**: Permission notifications (location, microphone, camera) may be hidden when the UI is toggled off.
 
