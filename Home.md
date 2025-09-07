@@ -6,9 +6,6 @@ Roadmap
   * easier to install
   * easier to maintain
 - [ ] support surfacing permission access notification requests while the UI is hidden
-- [ ] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background (rather than a cascading set of :has conditions every 10 pixels), pop-out window overflows beyond sidebar like Zen
-  * improve look and feel (perfect alignment between sideberry tabs and url bar)
-  * improve css performance
 
 Probably Not
 * ~support basing "vertical tabs" enabled option, versus horizontals tabs enabled~ there's a branch, takeaway: Firefox' horizontal tab mode (even though fennec is a vertical tab UI) from my efforts is easier to base from as a transform target, I don't yet see a gain of function in supporting "vertical tab" mode
@@ -17,6 +14,11 @@ Probably Not
 
 Things that probably some would find nice, that I don't have a need for
 * moving the sidebar to the right side
+
+Release v1.22
+- [x] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background (rather than a cascading set of :has conditions every 10 pixels), pop-out window overflows beyond sidebar like Zen
+  * improve look and feel (perfect alignment between sideberry tabs and url bar)
+  * improve css performance
 
 
 Release v1.21
