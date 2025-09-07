@@ -12,6 +12,6 @@
 
 ### I see only the URL bar but the sidebar is hidden, can't seem to reset it correctly.
 
-Issue: You deactivated the sidebar by toggling a sidebar panel, which by default in firefox is not joined with the URL bar component, so fennec cannot stop this until there is more robust native support (exploring, some progress, may or may not happen)
+**Issue**: The sidebar got deactivated by toggling a sidebar panel, which by default in firefox is not joined with the urlbar component, so the state becone desynced. 
 
-Workaround: try toggling the sidebar with any sidebar panel (sideberry, history, etc) and then try the userchrome toggle hotkey to resync state.
+Workaround: try toggling the sidebar with any sidebar panel (sideberry, history, etc) and then try the userchrome toggle extension hotkey to resync state. Ultimately the sidebar can be active or inactive, and userchrome can be active or inactive.  
