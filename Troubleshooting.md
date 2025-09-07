@@ -1,7 +1,7 @@
 ### Notifications Hidden When UI Toggled
 **Issue**: Permission notifications (location, microphone, camera) may be hidden when the UI is toggled off.
 
-**Context**: This affects situations where websites request permissions while in distraction-free mode.
+**Context**: This affects situations where websites request permissions while in Zen-mode.
 
 **Workaround**: Toggle the UI back on and retry the action to see missed notifications.
 
