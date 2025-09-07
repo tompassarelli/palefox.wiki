@@ -16,9 +16,8 @@ Things that probably some would find nice, that I don't have a need for
 * moving the sidebar to the right side
 
 Release v1.22
-- [x] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background (rather than a cascading set of :has conditions every 10 pixels), pop-out window overflows beyond sidebar like Zen
+- [x] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background
   * improve look and feel (perfect alignment between sideberry tabs and url bar)
-  * improve css performance
 
 
 Release v1.21
