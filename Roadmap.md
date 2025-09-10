@@ -1,8 +1,8 @@
-- [ ] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency
+- [x] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency
   * eliminate the sync issues currently at times caused by accidently toggling the sidebar rather than the ext.
   * easier to install
   * easier to maintain
-- [ ] support surfacing permission access notification requests while the UI is hidden
+- [ ] support surfacing permission access notification requests while the UI is hidden (expect this to work, have not recently tested)
 
 Probably Not
 - [ ]  support basing "vertical tabs" enabled option, versus horizontals tabs enabled
