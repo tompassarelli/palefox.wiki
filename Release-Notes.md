@@ -1,20 +1,3 @@
-Additional information not on the github readme. Roadmap is listed first, then releases (not tagged yet). 
-
-Roadmap 
-- [ ] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency
-  * eliminate the sync issues currently at times caused by accidently toggling the sidebar rather than the ext.
-  * easier to install
-  * easier to maintain
-- [ ] support surfacing permission access notification requests while the UI is hidden
-
-Probably Not
-* ~support basing "vertical tabs" enabled option, versus horizontals tabs enabled~ there's a branch, takeaway: Firefox' horizontal tab mode (even though fennec is a vertical tab UI) from my efforts is easier to base from as a transform target, I don't yet see a gain of function in supporting "vertical tab" mode
-* supporting "enable sidebar" when activated in firefox
-  * I might have a use to this, but hotkeys seem able to do everything needed here
-
-Things that probably some would find nice, that I don't have a need for
-* moving the sidebar to the right side
-
 Release v1.22
 - [x] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background
   * improve look and feel (perfect alignment between sideberry tabs and url bar)
