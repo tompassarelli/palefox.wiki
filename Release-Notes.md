@@ -1,4 +1,4 @@
-No commits are tagged yet I'm just going to do a rough time line of what was accomplish by month/week
+No commits are tagged yet I'm just going to do a rough time line of what has been accomplished.
 
 ## 09/2025
 Big milestones
