@@ -1,7 +1,7 @@
 No commits are tagged yet I'm just going to do a rough time line of what was accomplish by month/week
 
-09/2025
-big milestones
+## 09/2025
+Big milestones
 - [x] native support added for toggling sidebar -> toggles UI, removed dep on userchrome toggle extended 
   - small edge cases where a tiny border can seen from url icon-box when its highlighted on moz pages that still need handling
 - [x] support for "show sidebar" moz option that will be next to sideberry (I don't use this, some might)
@@ -10,7 +10,7 @@ tweaks
 - [x] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background
   * improve look and feel (perfect alignment between sideberry tabs and url bar)
 
-08/2025
+## 08/2025
 
 - [x] align all icons between sideberry, urlbar, and nav header
 - [x] add a subtle horizontal divider between nav header and url/tabs for easier scanning
