@@ -5,13 +5,9 @@
 
 **Workaround**: Toggle the UI back on and retry the action to see missed notifications.
 
-### UserChrome Toggle Extended Not Responding
-**Issue**: The extension hotkey may not trigger UI toggling.
+### urlbar and tabs seems to be stucked to side, normally there is a gap and its centered
+**Issue**: turning "show sidebar" mozilla setting on and off has werid impacts on chrome, so you need to restart if you are testing this
 
-**Workaround**: Click/hotkey the address bar then retry. 
+**Workaround**: restart firefox
 
-### I see only the URL bar but the sidebar is hidden, can't seem to reset it correctly.
 
-**Issue**: The sidebar got deactivated by toggling a sidebar panel, which by default in firefox is not joined with the urlbar component, so the state becone desynced. 
-
-Workaround: try toggling the sidebar with any sidebar panel (sideberry, history, etc) and then try the userchrome toggle extension hotkey to resync state. Ultimately the sidebar can be active or inactive, and userchrome can be active or inactive.  
