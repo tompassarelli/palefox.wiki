@@ -6,7 +6,8 @@
 
 Probably Not
 - [ ]  support basing "vertical tabs" enabled option, versus horizontals tabs enabled
-  - tried in a branch, takeaway: Firefox's horizontal tab mode from my efforts is easier to base from as a transform target vs vertical tab mode, I don't yet see a gain of function in supporting "vertical tab" mode. The only benefit would be if mozilla ever merges the url bar into tab bar in "vertical tab" mode? but the  you have the problem of having two different panels/splitters anyway from what I noticed
+  - tried in a branch, takeaway: Firefox's horizontal tab mode from my efforts is easier to base from as a transform target vs vertical tab mode, I don't yet see a gain of function in supporting "vertical tab" mode. 
+    - The only benefit would be if mozilla ever merges the url bar into tab bar in "vertical tab" mode? but the  you have the problem of having two different panels/splitters anyway from what I noticed
 - [x] DONE supporting "enable sidebar" when activated in firefox (the additional button menu)
   * I might have a use to this, but hotkeys seem able to do everything needed here
 
