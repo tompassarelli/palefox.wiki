@@ -6,7 +6,7 @@
 **Workaround**: Toggle the UI back on and retry the action to see missed notifications.
 
 ### urlbar and tabs seems to be stucked to side, normally there is a gap and its centered
-**Issue**: turning "show sidebar" mozilla setting on THEN off has werid impacts on chrome, so you need to restart if you are testing this
+**Issue**: turning "show sidebar" mozilla setting on THEN off has werid impacts on chrome I don't have a responsive solution for yet, so you need to restart if you are testing this
 
 **Workaround**: restart firefox
 
