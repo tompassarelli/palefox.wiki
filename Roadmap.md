@@ -5,7 +5,8 @@
 - [ ] support surfacing permission access notification requests while the UI is hidden
 
 Probably Not
-- [ ]  support basing "vertical tabs" enabled option, versus horizontals tabs enabled~ tried in a branch, takeaway: Firefox's horizontal tab mode from my efforts is easier to base from as a transform target vs vertical tab mode, I don't yet see a gain of function in supporting "vertical tab" mode.
+- [ ]  support basing "vertical tabs" enabled option, versus horizontals tabs enabled
+  - tried in a branch, takeaway: Firefox's horizontal tab mode from my efforts is easier to base from as a transform target vs vertical tab mode, I don't yet see a gain of function in supporting "vertical tab" mode.
 - [x] DONE supporting "enable sidebar" when activated in firefox (the additional button menu)
   * I might have a use to this, but hotkeys seem able to do everything needed here
 
