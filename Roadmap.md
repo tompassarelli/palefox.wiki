@@ -17,4 +17,4 @@
   * easier to install
   * easier to maintain
 - [x] supporting "enable sidebar" when activated in firefox (the additional button menu)
-  * I might have a use to this, but hotkeys seem able to do everything needed here
+  * I might have a use to this, but hotkeys seem able to do everything needed here. turned out to be pretty easy to support so I went ahead and did it for now, but not likely to maintain if it gets harder
