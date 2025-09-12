@@ -1,5 +1,5 @@
 ## Prioritized
-- [ ] perfect alignment on the padlock icon and settings icon, a bit finnicky atm because both are in flex contains in flex contains in flex containers
+- [ ] perfect alignment on the padlock icon and settings icon, a bit finnicky atm
 
 ## Someday
 - [ ] support surfacing permission access notification requests while the UI is hidden (expect this to work, have not recently tested)
