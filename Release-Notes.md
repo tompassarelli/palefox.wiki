@@ -3,7 +3,8 @@ No commits are tagged yet I'm just going to do a rough time line of what has bee
 ## 09/2025
 ### Mlestones
 - [x] native support added for toggling sidebar -> toggles UI, removed dep on userchrome toggle extended 
-  - small edge cases where a tiny border can seen from url icon-box when its highlighted on moz pages that still need handling
+  - small edge cases papercuts exist 
+    - bug: a tiny border can seen from url icon-box when its highlighted on mozilla pages
 - [x] support for "show sidebar" moz option that will be next to sideberry (I don't use this, some might)
 
 ### Enhancements
