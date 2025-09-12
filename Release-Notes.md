@@ -6,7 +6,7 @@ No commits are tagged yet I'm just going to do a rough time line of what has bee
   - small edge cases where a tiny border can seen from url icon-box when its highlighted on moz pages that still need handling
 - [x] support for "show sidebar" moz option that will be next to sideberry (I don't use this, some might)
 
-### Little Wins
+### Enhancements
 - [x] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background
   * improve look and feel (perfect alignment between sideberry tabs and url bar)
 
