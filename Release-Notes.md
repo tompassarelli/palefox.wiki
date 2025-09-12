@@ -4,7 +4,8 @@ No commits are tagged yet I'm just going to do a rough time line of what has bee
 ### Mlestones
 - [x] native support added for toggling sidebar -> toggles UI, removed dep on userchrome toggle extended 
   - small edge case bugs exist, i.e occasional clipping of url icon-box visible on mozilla pages in Zen Mode
-- [x] support for "show sidebar" moz option that will be next to sideberry (I don't use this, some might)
+- [x] support for "show sidebar"
+  - main maintainers don't use this, support would mostly need to be community driven moving forward
 
 ### Enhancements
 - [x] utilize a ::before or ::after background html element for a fully relative scale scaling urlbar background
