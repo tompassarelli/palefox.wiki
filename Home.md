@@ -1,3 +1,3 @@
 Welcome to the fennec-ui wiki!
 
-See the pages on the left for Release Notes, Roadmap, Troubleshooting
+Please see the page links on the right for articles
