@@ -1,5 +1,4 @@
 ## Prioritized
-- [ ] perfect alignment on the padlock icon and settings icon, a bit finnicky atm
 
 ## Someday
 - [ ] support surfacing permission access notification requests while the UI is hidden (expect this to work, have not recently tested)
@@ -12,6 +11,7 @@
 
 ## Completed
 
+- [x] alignment with 0.5px tolerance on the padlock icon and settings icon
 - [x] achieve the goal with native CSS of "hiding the sidebar, hides the UI" without extension dependency
   * eliminate the sync issues currently at times caused by accidently toggling the sidebar rather than the ext.
   * easier to install
