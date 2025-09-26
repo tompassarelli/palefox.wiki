@@ -10,7 +10,7 @@
 - [ ] support basing off "vertical tabs" option enabled, versus horizontals tabs enabled
   - tried in a branch, takeaway: horizontal mode is easier to base off, if we only care about sidebery
     - pros
-      - support a non-sidebery option in the future if mozilla sidebar functionality ever improves
+      - support a non-sidebery option in the future if mozilla vert-tab functionality ever improves
     - cons
       - maybe extra work to maintain
 - [ ] support moving the sidebar to the right side
