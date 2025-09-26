@@ -1,5 +1,7 @@
 ## Prioritized
-- [ ] possibly copy Zen Browser style direction on light/dark mode, and see what can be done about theme detection such that frame-bg in sideberry changes based on css light-dark. Currently I have avoided doing this because it makes themes more difficult to support, so if we can identify non-system theme usage inside sideberry somehow this would be achievable. 
+- [ ] Copy Zen Browser style direction on light/dark mode in sidebar
+  - currently frame-bg is not set in sidebery, meaning that, if we pursue this option, its going to remove the "seemless" look by defualt
+    - [ ] in sideberry, handle theme detection such that frame-bg changes based on css system light-dark versus user themes. 
 
 ## Someday
 - [ ] support surfacing permission access notification requests while the UI is hidden (expect this to work, have not recently tested)
