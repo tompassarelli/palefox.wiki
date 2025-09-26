@@ -8,7 +8,7 @@
 
 ## Probably Not
 - [ ] support basing off "vertical tabs" option enabled, versus horizontals tabs enabled
-  - tried in a branch, takeaway: Firefox's horizontal tab mode from my efforts is easier to base from as a transform target vs vertical tab mode, I don't yet see a gain of function in supporting "vertical tab" mode. 
+  - tried in a branch, takeaway: Firefox's horizontal tab mode from my efforts is easier to base from as a transform target
     - pros
       - support a non-sidebery option in the future if mozilla sidebar functionality ever improves
     - cons
