@@ -1,5 +1,5 @@
 ## Prioritized
-- [ ] Copy Zen Browser style direction on light/dark mode in sidebar
+- [ ] Explore something closer to Zen Browser style direction on light/dark mode in sidebar
   - currently frame-bg is not set in sidebery, meaning that, if we pursue this option, its going to remove the "seemless" look by defualt
     - [ ] in sideberry, handle theme detection such that frame-bg changes based on css system light-dark versus user themes. 
 
