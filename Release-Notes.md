@@ -1,7 +1,7 @@
 No commits are tagged yet I'm just going to do a rough time line of what has been accomplished.
 
 ## 09/2025
-### Mlestones
+### Milestones
 - [x] native support added for toggling sidebar -> toggles UI, removed dep on userchrome toggle extended 
   - small edge case bugs exist, i.e occasional clipping of url icon-box visible on mozilla pages in Zen Mode
 - [x] support for "show sidebar"
