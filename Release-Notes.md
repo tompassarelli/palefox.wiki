@@ -1,6 +1,6 @@
 No commits are tagged yet I'm just going to do a rough time line of what has been accomplished.
 
-## 04/2026
+## 03/2026
 - [x] implemented auto-hide/show behavior when mousing over the edge of the screen in zen mode
 
 ## 09/2025
