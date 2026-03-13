@@ -6,15 +6,6 @@
 ## Someday
 - [ ] support surfacing permission access notification requests while the UI is hidden (expect this to work, have not recently tested)
 
-## Probably Not
-- [ ] support basing off "vertical tabs" option enabled, versus horizontals tabs enabled
-  - tried in a branch, takeaway: horizontal mode is easier to base off, if we only care about sidebery
-    - pros
-      - support a non-sidebery option in the future if mozilla vert-tab functionality ever improves
-    - cons
-      - maybe extra work to maintain
-- [ ] support moving the sidebar to the right side
-
 ## Completed
 
 - [x] alignment with 0.5px tolerance on the padlock icon and settings icon
@@ -24,3 +15,12 @@
   * easier to maintain
 - [x] supporting "enable sidebar" when activated in firefox (the additional button menu)
   * I might have a use to this, but hotkeys seem able to do everything needed here. turned out to be pretty easy to support so I went ahead and did it for now, but not likely to maintain if it gets harder
+
+## Cancelled 
+- [x] support basing off "vertical tabs" option enabled, versus horizontals tabs enabled
+  - tried in a branch, takeaway: horizontal mode is easier to base off, if we only care about sidebery
+    - pros
+      - support a non-sidebery option in the future if mozilla vert-tab functionality ever improves
+    - cons
+      - just does not work quite right
+- [x] support moving the sidebar to the right side
