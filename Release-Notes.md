@@ -3,7 +3,7 @@ No commits are tagged yet — rough timeline of what has been accomplished.
 ## 03/2026
 
 ### Features
-- auto-hide/show behavior when mousing over the edge of the screen in Zen Mode
+- added option for auto-hide/show behavior when mousing over the edge of the screen in Zen Mode, require tweaking the css file
 - fade-in and fade-out animation when toggling the sidebar
 
 ## 09/2025
